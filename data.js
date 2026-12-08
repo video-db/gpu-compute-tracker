@@ -3,8 +3,8 @@ window.GPU_DATA = {
   "meta": {
     "name": "GPU Compute Tracker",
     "version": "1.0.0",
-    "updated": "2026-12-07",
-    "updatedAt": "2026-12-07T06:03:50.191Z",
+    "updated": "2026-12-08",
+    "updatedAt": "2026-12-08T06:03:07.643Z",
     "note": "Indicative public list & street pricing, normalized $/GPU/hr. Auto-refreshed daily via GitHub Actions. Verify with provider before committing.",
     "source": "curated from public provider pricing pages + aggregators"
   },
